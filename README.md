@@ -62,12 +62,9 @@ A few projects that show how I approach systems, algorithms, and infrastructure.
 <td width="50%"><a href="https://github.com/HamzaDazIA/minitalk"><img src="assets/project-minitalk.svg" width="100%" alt="Minitalk — inter-process text communication through UNIX signals in C." /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/HamzaDazIA/libft-42"><img src="assets/project-libft.svg" width="100%" alt="Libft — reusable C functions for memory, strings, linked lists, and static libraries." /></a></td>
-<td width="50%"><a href="https://github.com/HamzaDazIA/career-ops"><img src="assets/project-career.svg" width="100%" alt="Career-Ops — my fork of an AI-assisted career toolkit, with upstream authorship credited." /></a></td>
+<td colspan="2" align="center"><a href="https://github.com/HamzaDazIA/libft-42"><img src="assets/project-libft.svg" width="400" alt="Libft — reusable C functions for memory, strings, linked lists, and static libraries." /></a></td>
 </tr>
 </table>
-
-<sub>Career-Ops is an open-source fork; its README credits the original project and author.</sub>
 
 <br />
 
