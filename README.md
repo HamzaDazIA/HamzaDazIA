@@ -1,109 +1,52 @@
-# Hi there, I'm Hamza Dazia 👋
+<div align="center">
 
-<a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/binary/hdazia" alt="42 Stats" width="370" align="right"></a>
+# Hi, I'm Hamza Dazia 👋
 
-### 🚀 1337 Coding School Student | C++ Developer | DevOps & UI/UX Enthusiast
+**1337 / 42 Network student · C & C++ developer · Systems and DevOps enthusiast**
 
-I'm a passionate coder currently navigating the 42 Network curriculum at [1337 Coding School](https://1337.ma/). I focus on low-level programming, system architecture, and building seamless digital experiences.
+I build projects that help me understand how software works—from memory and UNIX signals to network protocols and container infrastructure.
 
----
+[Explore my projects](https://github.com/HamzaDazIA?tab=repositories) · [42 Intra — hdazia](https://profile.intra.42.fr/users/hdazia)
 
-## 🎯 Current Focus
-
-<table width="100%">
-  <tr>
-    <td width="60%">
-      - 💻 Mastering <strong>C++</strong> & System Programming<br>
-      - 🐳 Orchestrating environments with <strong>Docker</strong><br>
-      - 🌐 Building modern web apps with <strong>JS/TS</strong><br>
-      - 🎨 Refining UI/UX through <strong>HTML5/CSS3/Figma</strong>
-    </td>
-    <td>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22D3E3&width=435&lines=Hello+3alam!;Code+With+Purpose;C%2B%2B+Enthusiast;Docker+Orchestrator" alt="Typing SVG" />
-    </td>
-  </tr>
-</table>
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## About me
 
-### 🏗️ Core & Systems
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48" alt="C" />
-      <br>C
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" />
-      <br>C++
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" />
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
-      <br>Linux
-    </td>
-  </tr>
-</table>
+I'm studying at [1337 Coding School](https://1337.ma/), part of the 42 Network. My work focuses on low-level programming, algorithms, networking, and Linux environments. I'm also exploring web development and UI/UX with JavaScript, TypeScript, HTML, CSS, and Figma.
 
-### 🎨 Web & Frontend
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
-      <br>HTML5
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
-      <br>CSS3
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-      <br>JS
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
-      <br>TS
-    </td>
-  </tr>
-</table>
+## Selected projects
+
+| Project | What I built | Main technologies |
+| --- | --- | --- |
+| [Inception](https://github.com/HamzaDazIA/Inception42) | A containerized WordPress stack with TLS, database storage, caching, and supporting services | Docker, Compose, NGINX, MariaDB, Redis |
+| [ft_irc](https://github.com/HamzaDazIA/IRC---Internet-Relay-Chat-) | An IRC server with client registration, channels, messaging, operator commands, and a bonus bot | C++98, TCP sockets, poll |
+| [Push Swap](https://github.com/HamzaDazIA/PUSH_SWAP) | Integer sorting using two stacks, a limited instruction set, and move-cost calculations | C, algorithms, linked lists |
+| [Minitalk](https://github.com/HamzaDazIA/minitalk) | A small client/server program that transmits text through UNIX signals | C, SIGUSR1, SIGUSR2 |
+| [Libft](https://github.com/HamzaDazIA/libft-42) | A reusable library of string, memory, conversion, output, and linked-list functions | C, static libraries, Make |
+
+## Tools I work with
+
+**Systems:** C · C++ · Linux · UNIX APIs · Git · Make  
+**Infrastructure:** Docker · Docker Compose · NGINX · MariaDB · Redis  
+**Web interests:** JavaScript · TypeScript · HTML · CSS · Figma
+
+## What I'm working on
+
+- Building a stronger foundation in C++, system design, and network programming.
+- Creating reproducible development environments with Docker.
+- Connecting systems knowledge with web application development.
+- Making my projects easier to understand, build, and explore.
+
+## Exploring open source
+
+[Career-Ops](https://github.com/HamzaDazIA/career-ops) is my fork of an AI-assisted job search toolkit. The original project and authorship are credited in its README.
 
 ---
 
-## 📊 GitHub Analytics
+<div align="center">
 
-<table>
-  <tr>
-    <td>
-      <img align="center" src="https://github-readme-stats.vercel.app/api?username=HamzaDazIA&show_icons=true&theme=radical&include_all_commits=true" />
-    </td>
-    <td>
-      <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaDazIA&layout=compact&theme=radical&langs_count=6&hide=procfile" />
-    </td>
-  </tr>
-</table>
+**Find me on [GitHub](https://github.com/HamzaDazIA) or [42 Intra](https://profile.intra.42.fr/users/hdazia).**
 
----
-
-## 🌐 Let's Connect
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/HamzaDazIA">
-        <img src="https://img.icons8.com/3d-fluency/94/github.png" width="64" alt="GitHub"/>
-        <br>GitHub
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://profile.intra.42.fr/users/hdazia">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXfAZMOWHDQ3DKE63A9jWhIqQaKcKqUIXvzg&s" width="64" alt="42 Intra"/>
-        <br>42 Intra
-      </a>
-    </td>
-  </tr>
-</table>
+</div>
