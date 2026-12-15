@@ -1,0 +1,31 @@
+import {readFile,readdir,stat} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import sharp from 'sharp';
+import {streaks,allocate} from './metrics.mjs';
+const d=(date,contributionCount)=>({date,contributionCount});
+assert.deepEqual(streaks([],'2026-12-15'),{current:0,longest:0,longestStart:null,longestEnd:null});
+assert.equal(streaks([d('2026-12-13',1),d('2026-12-14',2),d('2026-12-15',0)],'2026-12-15').current,2);
+assert.equal(streaks([d('2026-12-13',1),d('2026-12-15',1)],'2026-12-15').longest,1);
+assert.equal(streaks([d('2026-12-13',1),d('2026-12-14',0),d('2026-12-15',0)],'2026-12-15').current,0);
+assert.equal(streaks([d('2026-12-15',1),d('2026-12-16',1)],'2026-12-15').longest,1);
+assert.equal(streaks([d('2026-12-31',1),d('2027-01-01',1)],'2027-01-01').current,2);
+assert.equal(allocate([{size:1},{size:1},{size:1}]).reduce((s,l)=>s+l.count,0),100);
+assert.deepEqual(allocate([{size:0}]),[]);
+const config=JSON.parse(await readFile('profile/config.json','utf8'));
+const expected=8+config.projects.length+config.links.length;
+const files=(await readdir('profile/cards')).filter(f=>f.endsWith('.svg'));
+assert.equal(files.length,expected*2);
+for(const name of files){
+ const svg=await readFile('profile/cards/'+name,'utf8');
+ assert.ok(svg.includes('prefers-reduced-motion'),name);
+ assert.ok(svg.includes('data:font/woff2;base64,'),name);
+ assert.ok(!/<script|<foreignObject|(?:href|src)=["']https?:/i.test(svg),name);
+ assert.ok(!/NaN|undefined/.test(svg.replace(/base64,[A-Za-z0-9+/=]+/g,"base64,FONT")),name);
+ assert.ok((await stat('profile/cards/'+name)).size<500000,name);
+ await sharp(Buffer.from(svg)).png().toBuffer();
+}
+const readme=await readFile('README.md','utf8');
+assert.equal((readme.match(/<picture>/g)||[]).length,expected);
+assert.equal((readme.match(/alt="/g)||[]).length,expected);
+for(const match of readme.matchAll(/(?:src|srcset)="([^"]+)"/g))await stat(match[1]);
+console.log('Passed: all SVGs render, embedded fonts, reduced motion, README asset paths, streak edge cases, exact 100-square allocation.');

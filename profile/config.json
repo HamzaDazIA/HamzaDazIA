@@ -1,0 +1,116 @@
+{
+  "username": "HamzaDazIA",
+  "name": "HAMZA",
+  "fullName": "Hamza Dazia",
+  "role": "Software developer",
+  "location": "Morocco · 1337 / 42 Network",
+  "tagline": "Systems. APIs. Interfaces.",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building APIs and interfaces with Spring Boot and React",
+      "label": "building"
+    },
+    {
+      "message": "Exploring systems, networking and memory management",
+      "label": "learning"
+    },
+    {
+      "message": "Docker services, an IRC server and sorting algorithms",
+      "label": "projects"
+    },
+    {
+      "message": "Learning by building at 1337, part of the 42 Network",
+      "label": "foundation"
+    }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "Spring Boot",
+    "React",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Linux",
+    "NGINX",
+    "Git",
+    "Maven",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "Inception",
+      "repo": "Inception42",
+      "description": "Containerized services with TLS and persistent storage.",
+      "language": "Dockerfile",
+      "tags": [
+        "Docker",
+        "NGINX",
+        "MariaDB"
+      ]
+    },
+    {
+      "name": "ft_irc",
+      "repo": "IRC---Internet-Relay-Chat-",
+      "description": "A C++98 IRC server built on TCP sockets and poll.",
+      "language": "C++",
+      "tags": [
+        "Networking",
+        "Non-blocking I/O"
+      ]
+    },
+    {
+      "name": "Push Swap",
+      "repo": "PUSH_SWAP",
+      "description": "Stack sorting with move-cost calculations in C.",
+      "language": "C",
+      "tags": [
+        "Algorithms",
+        "Linked lists"
+      ]
+    },
+    {
+      "name": "Minitalk",
+      "repo": "minitalk",
+      "description": "Inter-process text communication using UNIX signals.",
+      "language": "C",
+      "tags": [
+        "UNIX",
+        "Signals"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/HamzaDazIA",
+      "icon": "github"
+    },
+    {
+      "label": "42 Intra",
+      "url": "https://profile.intra.42.fr/users/hdazia",
+      "icon": "42"
+    },
+    {
+      "label": "Projects",
+      "url": "https://github.com/HamzaDazIA?tab=repositories",
+      "icon": "code"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/hamza-dazia-850091381/",
+      "icon": "linkedin"
+    }
+  ],
+  "avatarCrop": {
+    "left": 158,
+    "top": 142,
+    "width": 146,
+    "height": 166
+  }
+}
