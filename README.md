@@ -6,10 +6,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Technology stack: C, C++, Java, JavaScript, TypeScript, Spring Boot, React, Tailwind CSS, PostgreSQL, Redis, Docker, Linux, NGINX, Git, Maven, Figma" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity. Sample data: real statistics not yet fetched." /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language percentages by code bytes. Sample data: language distribution not yet fetched." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity. {&quot;commits&quot;:101,&quot;prs&quot;:1,&quot;issues&quot;:0,&quot;stars&quot;:0,&quot;repos&quot;:6,&quot;followers&quot;:40}" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language percentages by code bytes. C++ 43%, C 41%, JavaScript 9%, Makefile 3%, HTML 2%, Other 2%" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Sample data: contribution calendar not yet fetched." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Total 247, current 1 days, longest 7 days." /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg" /><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects" /></picture>
 
