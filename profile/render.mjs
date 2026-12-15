@@ -123,7 +123,7 @@ for(theme of ['light','dark']){
  if(day || !data)b+=block(x,y,12,p.grid[level],Math.floor(i/7)*1.2);
  if(day&&streak.longestStart&&day.date>=streak.longestStart&&day.date<=streak.longestEnd)b+=rect(x-1,y-1,14,14,'none',3,'stroke="'+p.accent+'" stroke-width="1" class="sweep" style="animation-delay:'+round(i*.006)+'s"');
  }
- const metrics=[['Contributions',data?.calendar.totalContributions],['Current streak',data?streak.current+' days':null],['Longest streak',data?streak.longest+' days':null]];
+ const metrics=[['Contributions',data?.calendar.totalContributions],['Current streak',data?streak.current+(streak.current===1?' day':' days'):null],['Longest streak',data?streak.longest+(streak.longest===1?' day':' days'):null]];
  metrics.forEach(([label,value],i)=>{b+=txt(943,126+i*71,label,13,p.muted)+txt(943,157+i*71,value??'—',26);});
  if(data) b+=txt(36,310,days[0]?.date+' → '+days.at(-1)?.date,12,p.muted)+txt(36,343,streak.longest?'Longest: '+streak.longestStart+' → '+streak.longestEnd:'No active streak in this window',13,p.accent)+txt(36,374,'Updated '+data.fetchedAt.slice(0,10)+' · public activity',11,p.muted);
  else b+=txt(36,329,'Sample data · contribution calendar awaiting first sync',14,p.muted);
