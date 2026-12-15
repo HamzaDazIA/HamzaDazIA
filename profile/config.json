@@ -110,6 +110,17 @@
         "name": "Mr. Amin",
         "username": "MrAmine999"
       }
+    },
+    {
+      "name": "ft_transcendence",
+      "repo": null,
+      "description": "A full-stack web application prototype in development.",
+      "language": "Prototype",
+      "tags": [
+        "Prototype",
+        "Private repo",
+        "Full stack"
+      ]
     }
   ],
   "links": [

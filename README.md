@@ -22,6 +22,8 @@
 <a href="https://github.com/HamzaDazIA/Minishell"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg" /><img src="profile/cards/project-5-light.svg" width="49%" alt="Minishell — A C shell with pipes, redirections and built-in commands. UNIX, Parsing, Private repo" /></picture></a>
 <a href="https://github.com/MrAmine999/cub3d"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg" /><img src="profile/cards/project-6-light.svg" width="49%" alt="Cub3D — A C raycaster with textured walls and map validation. Built with Mr. Amin (@MrAmine999). Raycasting, MiniLibX, Graphics" /></picture></a>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg" /><img src="profile/cards/project-7-light.svg" width="49%" alt="ft_transcendence — A full-stack web application prototype in development. Prototype, Private repo, Full stack" /></picture>
+
 
 <sub>Cub3D · built with <a href="https://github.com/MrAmine999">Mr. Amin (@MrAmine999)</a></sub>
 
