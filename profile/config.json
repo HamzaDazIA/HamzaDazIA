@@ -83,6 +83,33 @@
         "UNIX",
         "Signals"
       ]
+    },
+    {
+      "name": "Minishell",
+      "repo": "Minishell",
+      "description": "A C shell with pipes, redirections and built-in commands.",
+      "language": "C",
+      "tags": [
+        "UNIX",
+        "Parsing",
+        "Private repo"
+      ]
+    },
+    {
+      "name": "Cub3D",
+      "owner": "MrAmine999",
+      "repo": "cub3d",
+      "description": "A C raycaster with textured walls and map validation.",
+      "language": "C",
+      "tags": [
+        "Raycasting",
+        "MiniLibX",
+        "Graphics"
+      ],
+      "collaborator": {
+        "name": "Mr. Amin",
+        "username": "MrAmine999"
+      }
     }
   ],
   "links": [

@@ -19,6 +19,11 @@
 <a href="https://github.com/HamzaDazIA/PUSH_SWAP"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><img src="profile/cards/project-3-light.svg" width="49%" alt="Push Swap — Stack sorting with move-cost calculations in C. Algorithms, Linked lists" /></picture></a>
 <a href="https://github.com/HamzaDazIA/minitalk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><img src="profile/cards/project-4-light.svg" width="49%" alt="Minitalk — Inter-process text communication using UNIX signals. UNIX, Signals" /></picture></a>
 
+<a href="https://github.com/HamzaDazIA/Minishell"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg" /><img src="profile/cards/project-5-light.svg" width="49%" alt="Minishell — A C shell with pipes, redirections and built-in commands. UNIX, Parsing, Private repo" /></picture></a>
+<a href="https://github.com/MrAmine999/cub3d"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg" /><img src="profile/cards/project-6-light.svg" width="49%" alt="Cub3D — A C raycaster with textured walls and map validation. Built with Mr. Amin (@MrAmine999). Raycasting, MiniLibX, Graphics" /></picture></a>
+
+
+<sub>Cub3D · built with <a href="https://github.com/MrAmine999">Mr. Amin (@MrAmine999)</a></sub>
 
 <a href="https://github.com/HamzaDazIA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><img src="profile/cards/link-1-light.svg" width="23%" alt="Connect with Hamza: GitHub" /></picture></a>
 <a href="https://profile.intra.42.fr/users/hdazia"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><img src="profile/cards/link-2-light.svg" width="23%" alt="Connect with Hamza: 42 Intra" /></picture></a>

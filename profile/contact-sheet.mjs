@@ -1,6 +1,9 @@
 import sharp from 'sharp';
 import {readFile} from 'node:fs/promises';
-const rows=[['header'],['about'],['stack'],['stats','languages'],['streak'],['projects'],['project-1','project-2'],['project-3','project-4'],['link-1','link-2','link-3','link-4'],['footer']];
+const config=JSON.parse(await readFile('profile/config.json','utf8'));
+const projectRows=[];
+for(let i=0;i<config.projects.length;i+=2)projectRows.push(config.projects.slice(i,i+2).map((_,j)=>'project-'+(i+j+1)));
+const rows=[['header'],['about'],['stack'],['stats','languages'],['streak'],['projects'],...projectRows,['link-1','link-2','link-3','link-4'],['footer']];
 for(const theme of ['light','dark']) {
  let top=20; const layers=[];
  for(const row of rows){
