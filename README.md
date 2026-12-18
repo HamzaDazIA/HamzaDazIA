@@ -9,7 +9,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity. {&quot;commits&quot;:104,&quot;prs&quot;:2,&quot;issues&quot;:0,&quot;stars&quot;:0,&quot;repos&quot;:6,&quot;followers&quot;:40}" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language percentages by code bytes. C++ 43%, C 40%, JavaScript 9%, HTML 3%, Makefile 3%, Other 2%" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Total 247, current 0 days, longest 7 days." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Total 245, current 0 days, longest 7 days." /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg" /><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects" /></picture>
 
