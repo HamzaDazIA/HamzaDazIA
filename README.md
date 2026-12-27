@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Technology stack: C, C++, Java, JavaScript, TypeScript, Spring Boot, React, Tailwind CSS, PostgreSQL, Redis, Docker, Linux, NGINX, Git, Maven, Figma" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity. {&quot;commits&quot;:140,&quot;prs&quot;:31,&quot;issues&quot;:0,&quot;stars&quot;:0,&quot;repos&quot;:6,&quot;followers&quot;:40}" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity. {&quot;commits&quot;:140,&quot;prs&quot;:31,&quot;issues&quot;:0,&quot;stars&quot;:0,&quot;repos&quot;:6,&quot;followers&quot;:39}" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Language percentages by code bytes. C++ 43%, C 40%, JavaScript 9%, HTML 3%, Makefile 3%, Other 2%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. Total 201, current 0 days, longest 7 days." /></picture>
